@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EcoPulizie Chivasso - Contatti</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <div class="logo">EcoPulizie</div>
+        <img src="img/logo.png" alt="EcoPulizie Logo" class="logo">
         <button class="menu-btn" aria-label="Apri menu">☰</button>
         <nav class="nav-menu">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="chi-siamo.html">Chi siamo</a></li>
                 <li><a href="servizi.html">Servizi</a></li>
-                <li><a href="contatti.html">Contatti</a></li>
+                <li><a href="contatti.html" class="active">Contatti</a></li>
             </ul>
         </nav>
     </header>
@@ -23,17 +23,20 @@
     <main>
         <section class="page-content">
             <h1>Contattaci</h1>
-            <p>Richiedi un preventivo gratuito o maggiori informazioni compilando il modulo.</p>
+            <p>Richiedi un preventivo gratuito o maggiori informazioni compilando il modulo. Ti risponderemo entro 24 ore.</p>
             
             <form id="contact-form">
                 <label for="nome">Nome e Cognome *</label>
-                <input type="text" id="nome" name="nome" required>
+                <input type="text" id="nome" name="nome" placeholder="Inserisci il tuo nome completo" required>
                 
                 <label for="email">Email *</label>
-                <input type="email" id="email" name="email" required>
+                <input type="email" id="email" name="email" placeholder="esempio@email.it" required>
+                
+                <label for="telefono">Telefono (opzionale)</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Il tuo numero di telefono">
                 
                 <label for="messaggio">Messaggio *</label>
-                <textarea id="messaggio" name="messaggio" rows="5" required></textarea>
+                <textarea id="messaggio" name="messaggio" rows="5" placeholder="Descrivi la tua richiesta..." required></textarea>
                 
                 <button type="submit">Invia richiesta</button>
                 <p id="form-feedback"></p>
